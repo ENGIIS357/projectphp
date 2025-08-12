@@ -11,11 +11,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $_SESSION['color'] = $color;
     
     // إعادة التوجيه إلى صفحة النتيجة مع منع إعادة إرسال النموذج
-    header("Location: result.php", true, 303);
+    header("Location: result.php?name=$name$color=$color", true, 303);
     exit;
 } else {
     // إذا حاول المستخدم الوصول مباشرة إلى process.php
-    header("Location: index.php");
+    header("HTTP/1.0 Not Found");
     exit;
 }
 ?>
