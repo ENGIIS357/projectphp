@@ -1,7 +1,7 @@
-/* تطبيق بعض التنسيقات الأساسية */
+/*  بعض التنسيقات الأساسية */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
+    background-color: #bfb9b9;
     margin: 0;
     padding: 0;
     line-height: 1.6;
@@ -38,7 +38,7 @@ select {
 }
 
 button {
-    background-color: #4CAF50;
+    background-color: #a09494;
     color: white;
     padding: 10px 15px;
     border: none;
@@ -47,13 +47,13 @@ button {
 }
 
 button:hover {
-    background-color: #45a049;
+    background-color: #f4bdd6;
 }
 
 .back-link {
     display: inline-block;
     margin-top: 20px;
-    color: #4CAF50;
+    color: #2d2a2b;
     text-decoration: none;
 }
 

@@ -44,7 +44,7 @@ $currentTime = date("h:i:s A");
   </div>
         
  <div class="links">
-     <p>يمكنك أيضاً زيارة <a href="hello.php?name=زائر">صفحة الترحيب</a></p>
+     <p>   <a href="hello.php?name=زائر">صفحة الترحيب</a></p>
         </div>
     </div>
 </body>
